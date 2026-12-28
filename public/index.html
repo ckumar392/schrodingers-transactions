@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Schrödinger's Transactions</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><text y=%22.9em%22 font-size=%2256%22>🐈</text></svg>" />
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="cat">🐈</span>
+            <div>
+                <h1>Schrödinger's Transactions</h1>
+                <p class="tag">One event. Several contradictory truths.</p>
+            </div>
+        </div>
+        <div class="metrics" id="metrics">
+            <div><label>events</label><b id="m-events">0</b></div>
+            <div><label>order rows</label><b id="m-orders">0</b></div>
+            <div><label>notifications</label><b id="m-notifs">0</b></div>
+            <div><label>analytics</label><b id="m-analytics">0</b></div>
+        </div>
+    </header>
+
+    <section class="controls">
+        <div class="control-group">
+            <button id="btn-create" class="primary">+ Create order</button>
+            <button id="btn-burst">Burst x5</button>
+        </div>
+
+        <div class="control-group">
+            <label class="toggle">
+                <input type="checkbox" id="toggle-idem" />
+                <span class="slider"></span>
+                <span>Idempotent consumers</span>
+            </label>
+        </div>
+
+        <div class="control-group injectors" id="injectors"></div>
+    </section>
+
+    <section class="tour">
+        <span class="tour-label">GUIDED TOUR</span>
+        <div class="tour-steps" id="tour-steps"></div>
+        <div class="tour-actions">
+            <button id="btn-play" class="ghost">Play all</button>
+            <button id="btn-reset" class="ghost">Reset</button>
+        </div>
+    </section>
+
+    <main class="main">
+        <aside class="event-list">
+            <div class="list-header">
+                <span>EVENT STREAM</span>
+                <span id="conn-dot" class="dot" title="live connection"></span>
+            </div>
+            <ul id="events"></ul>
+        </aside>
+
+        <section class="detail" id="detail"></section>
+    </main>
+
+    <footer class="foot">
+        <code>"Exactly-once is not a system property. It is an illusion created by careful coordination, and it breaks under partial failure."</code>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
